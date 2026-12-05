@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.tar.gz
+*.zip
+*.log
+.DS_Store
